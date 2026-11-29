@@ -1,0 +1,5 @@
+openai>=1.40
+langchain>=1.0
+langchain-groq>=1.0
+gspread>=6.0
+chromadb>=1.0
